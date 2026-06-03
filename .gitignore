@@ -1,0 +1,4 @@
+# Local server configurations and database exports
+.db
+*.sql
+.env
